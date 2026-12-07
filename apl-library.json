@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_history",
+  "package": "SQLAlchemy-History",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_history — مكتبة sqlalchemy_history للغة APL للغة APL",
+  "description": "مكتبة sqlalchemy_history للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_history.",
+  "entry": "sqlalchemy_history_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "SQLAlchemy-History"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_history"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_history"
+}
